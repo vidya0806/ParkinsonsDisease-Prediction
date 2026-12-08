@@ -308,5 +308,3 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 Add your chosen license here (for example MIT) and include a `LICENSE` file in the repository.
 
 ---
-
-&copy; 2024 Parkinson's Early Detection System. All rights reserved.
